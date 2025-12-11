@@ -1,0 +1,83 @@
+commit bb82aae2e9e10eda8894e05b3b705a78a4c341be
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 18:02:11 2025 +0000
+
+    Added documentation
+
+commit 1f0bc23e7fefcfcd00f9e93d0c5a2285b91d5683
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 17:16:41 2025 +0000
+
+    Added docstring to layer3
+
+commit 7f27ba7350e18700d334abcbb2b17ea419212633
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 17:14:29 2025 +0000
+
+    Added the documentation
+
+commit 05c7edca3593475f1c12b75b236bc4cb9c60f876
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 17:09:54 2025 +0000
+
+    Added more information about usage and structure of project
+
+commit 2832831822dc58e4d724d61e7cf9be6e2b96bc0f
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 17:02:59 2025 +0000
+
+    Added information to main function in layer3 network code
+
+commit 4eeb77fa55f8196fbdecfe0476a442543bc2152e
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 17:01:48 2025 +0000
+
+    Added information to readme and also addded the mininet package
+
+commit 06f561eb65f612636649b53c59c19672b556304e
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 16:56:33 2025 +0000
+
+    Added readme inital
+
+commit fd2d7c8723222359a33b2d41355918aaa1470721
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 16:50:07 2025 +0000
+
+    Everything is working beautifully all routers are being pinged now
+
+commit 6ef71fedd43e626ad909ff18c7e3221aeb7f5361
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 16:42:23 2025 +0000
+
+    Fixed to match hw and all subnets working
+
+commit 59b58f6636b08f976b8109b31343a8d2535f6afc
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 16:09:24 2025 +0000
+
+    Added the new change based off new understanding of assignment with only 2 hosts
+
+commit 4414aab900969287776fe6ab57f674aa355320f6
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 07:06:12 2025 +0000
+
+    Fixed the issue with router not picking up file size was being limited by the vm being used all working
+
+commit 3bc2197a6d54fcee01b5c5b13bea280df293658e
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 06:15:00 2025 +0000
+
+    Added routers plus the routes to each host
+
+commit 07bba6bdab116947f8dfa4d734377943389f4136
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 06:10:50 2025 +0000
+
+    Part 2 completed with lans init
+
+commit cdaf0da061ae7fb974cb3604fe62df0b33bf6c85
+Author: xkabot <ACIsaacson321@gmail.com>
+Date:   Wed Dec 3 06:08:54 2025 +0000
+
+    Added initial commit with part 1
